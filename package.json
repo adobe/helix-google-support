@@ -57,7 +57,7 @@
     "mocha-multi-reporters": "1.5.2",
     "mocha-suppress-logs": "0.6.0",
     "nock": "15.0.6",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.1"
   },
   "lint-staged": {
     "*.js": "eslint",
