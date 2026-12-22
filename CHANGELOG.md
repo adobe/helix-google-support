@@ -1,3 +1,10 @@
+## [4.0.9](https://github.com/adobe/helix-google-support/compare/v4.0.8...v4.0.9) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update external fixes ([#610](https://github.com/adobe/helix-google-support/issues/610)) ([e507773](https://github.com/adobe/helix-google-support/commit/e507773d04dc2f90dea6eadbeeba407df4c57942))
+
 ## [4.0.8](https://github.com/adobe/helix-google-support/compare/v4.0.7...v4.0.8) (2026-11-03)
 
 
